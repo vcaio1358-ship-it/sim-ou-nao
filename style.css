@@ -1,0 +1,74 @@
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+
+    background-color: #FFE6EA;
+}
+
+.card {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    border-radius: 8px;
+
+    height: 600px;
+    width: 600px;
+
+    background-color: #fff;
+    border: 8px;
+    box-shadow: 2px 2px 5px 1px rgba(0,0,0,0.2);
+}
+
+.card .question p {
+    font-size: 32px;
+    font-family: sans-serif;
+    font-weight: 600;
+}
+
+.buttons {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+.btn-yes,
+.btn-no {
+    height: 48px;
+    width: 100px;
+
+    border: none;
+    border-radius: 8px;
+
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-yes {
+    background-color: #9AFF9A;
+}
+
+.btn-no {
+    background-color: #FF9A9A;
+}
+
+.answer {
+    display: none;
+    font-size: 28px;
+    font-family: sans-serif;
+    border-radius: 8px;
+    padding: 10px;
+    text-align: center;
+    
+}
+
+.gif-pergunta {
+    width: 150px;
+    display: block;
+    margin: 0 auto 15px auto;
+}
+
